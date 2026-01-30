@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #0f172a;
+  color: white;
+
+}
+
+.page {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+
+
+.card {
+  padding: 20px;
+  background: #1e293b;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  text-align: center;
+}
+
+.demo-box {
+  margin-top: 40px;
+  padding: 40px;
+  background: #22c55e;
+  border-radius: 16px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.back-btn {
+  margin-bottom: 20px;
+}
